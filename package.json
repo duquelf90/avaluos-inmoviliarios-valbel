@@ -19,7 +19,7 @@
     "analytics": "^0.8.1",
     "animate.css": "^4.1.1",
     "framer-motion": "^11.2.13",
-    "next": "^15.2.4",
+    "next": "15.2.8",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-preset-env": "^7.7.2",
     "react": "18.2.0",
